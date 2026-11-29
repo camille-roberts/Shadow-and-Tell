@@ -6,7 +6,7 @@ This repository is the first working prototype for INFO 693 (Fall 2026), by Cami
 
 ## AI disclosure
 
-The reading room illustration in the parent interface (`src/assets/reading-room.jpg`) is the author's original artwork. All code in this repository (the React app, the local server, and the ESP32 firmware) and the 3D puppet models were vibe coded entirely with Claude (Anthropic, 2026, Opus 5.5 version) from the author's design direction, testing, and revisions. Claude was also used during the research process, to organize the design report, and to give feedback on the writing and outline. The product concept, design decisions, and testing are the author's own.
+The reading room illustration in the parent interface (`src/assets/reading-room.jpg`) is human sketched. All code in this repository (the React app, the local server, and the ESP32 firmware) and the 3D puppet models were vibe coded entirely with Claude (Anthropic, 2026, Opus 5.5 version) from the author's design direction, testing, and revisions. Claude was also used to organize this repo. The product concept, design decisions, and testing are the author's own.
 
 While the app runs, it calls the Claude API to write story questions, check them for age-appropriateness, and build the story outline.
 
