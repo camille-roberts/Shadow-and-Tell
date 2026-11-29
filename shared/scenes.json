@@ -1,0 +1,14 @@
+[
+  { "id": "forest_day", "location": "forest", "mood": "calm", "theme": "nature" },
+  { "id": "forest_night", "location": "forest", "mood": "spooky", "theme": "nature" },
+  { "id": "house_inside", "location": "house", "mood": "cozy", "theme": "home" },
+  { "id": "backyard", "location": "yard", "mood": "playful", "theme": "home" },
+  { "id": "beach", "location": "beach", "mood": "sunny", "theme": "water" },
+  { "id": "underwater", "location": "ocean", "mood": "curious", "theme": "water" },
+  { "id": "city_street", "location": "city", "mood": "busy", "theme": "town" },
+  { "id": "school", "location": "school", "mood": "friendly", "theme": "town" },
+  { "id": "castle", "location": "castle", "mood": "grand", "theme": "fantasy" },
+  { "id": "night_sky", "location": "sky", "mood": "dreamy", "theme": "space" },
+  { "id": "mountain", "location": "mountain", "mood": "adventurous", "theme": "nature" },
+  { "id": "storm", "location": "outside", "mood": "stormy", "theme": "weather" }
+]

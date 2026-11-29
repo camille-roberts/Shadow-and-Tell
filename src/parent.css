@@ -1,0 +1,137 @@
+/* Parent page: the reading room. Everything is scoped under .parent so the
+   device page keeps its plain test styling. */
+
+.parent {
+  --ink: #2B2622;
+  --muted: #5C534A;
+  --paper: #FFFDF7;
+  --room: #F7F0E3;
+  --floor: #DCC7A6;
+  --navy: #22209A;
+  min-height: 100vh;
+  background: #FBF3DF;
+  color: var(--ink);
+  font-family: Nunito, system-ui, sans-serif;
+  padding: 24px 20px 48px;
+  box-sizing: border-box;
+}
+.parent > * { max-width: 1200px; margin-left: auto; margin-right: auto; }
+.parent button { font-family: inherit; }
+.parent h1, .parent h2 { margin: 0; }
+.parent h2 { font-size: 17px; margin-bottom: 6px; }
+.parent p { margin: 0; }
+.parent ul, .parent ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 4px; }
+.parent :focus-visible { outline: 3px solid #2F4B6E; outline-offset: 3px; }
+
+.p-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.p-logo { font-family: "Patrick Hand", "Comic Sans MS", cursive; font-size: 32px; line-height: 1; color: var(--navy); }
+.p-logo span { font-family: Nunito, sans-serif; font-size: 15px; font-weight: 600; color: var(--muted); }
+.p-header nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.p-nav { background: transparent; border: 2px solid transparent; border-radius: 999px; padding: 8px 16px; font-size: 16px; font-weight: 600; cursor: pointer; color: var(--ink); min-height: 44px; }
+.p-nav:hover { border-color: var(--ink); }
+.p-nav[aria-current="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+.p-sign { font-family: "Patrick Hand", cursive; font-weight: 400; background: var(--paper); border: 2px solid var(--ink); border-radius: 4px; padding: 2px 12px; font-size: 21px; line-height: 1.3; box-shadow: 2px 2px 0 var(--ink); }
+.p-sign.small { font-size: 18px; }
+.p-muted { font-size: 15px; color: var(--muted); }
+
+/* reading room */
+.p-room { border: 2px solid var(--ink); border-radius: 16px; overflow: hidden; background: var(--room); }
+.p-room-top { display: flex; flex-wrap: wrap; gap: 24px; padding: 28px 28px 8px; align-items: flex-end; }
+.p-library { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.p-library-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.p-case { background: #8B6A47; border: 2px solid var(--ink); border-radius: 6px; padding: 12px 14px 0; overflow-x: auto; }
+.p-shelf { display: flex; align-items: flex-end; gap: 5px; height: 168px; padding: 0 10px; background: #EFE3CC; border-bottom: 12px solid #6E5236; min-width: 400px; }
+.p-spine { width: 34px; border: none; border-radius: 3px 3px 0 0; cursor: pointer; color: var(--paper); font-family: "Patrick Hand", cursive; font-size: 15px; writing-mode: vertical-rl; transform: rotate(180deg); padding: 8px 0; box-shadow: inset -4px 0 0 rgba(0, 0, 0, 0.18); transition: transform 0.15s; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.p-spine:hover { transform: rotate(180deg) translateY(8px); }
+.p-spine-empty { width: 34px; border: 1.5px dashed #B9AD99; border-bottom: none; border-radius: 3px 3px 0 0; box-sizing: border-box; }
+
+.p-corner { flex: 1 1 300px; display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.p-corner-top { display: flex; align-items: flex-end; gap: 18px; }
+.p-board { width: 120px; height: 150px; background: var(--ink); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #F3E2B8; font-family: "Patrick Hand", cursive; font-size: 24px; line-height: 1.1; box-shadow: 3px 3px 0 #8B6A47; transform: rotate(2deg); }
+.p-board .amp { font-size: 18px; }
+
+.p-obj { background: transparent; border: 2px dashed transparent; border-radius: 14px; padding: 8px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px; color: var(--ink); }
+.p-obj:hover:not(:disabled) { border-color: var(--ink); background: rgba(255, 253, 247, 0.55); }
+.p-obj:disabled { cursor: default; opacity: 0.6; }
+
+.p-floor { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-around; gap: 12px; padding: 12px 20px 16px; background: var(--floor); border-top: 2px solid var(--ink); }
+
+/* inner pages */
+.p-page { border: 2px solid var(--ink); border-radius: 16px; background: var(--paper); padding: 28px; display: flex; flex-direction: column; gap: 20px; font-size: 16px; line-height: 1.5; }
+.p-two { flex-direction: row; flex-wrap: wrap; gap: 28px; }
+.p-col { flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; }
+.p-settings { max-width: 720px; gap: 28px; }
+.p-settings .p-col { flex: none; }
+.p-title { font-family: "Patrick Hand", cursive; font-size: 34px; font-weight: 400; line-height: 1.1; }
+.p-story { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+.p-story-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.p-cover { flex: 0 0 200px; height: 270px; border: 2px solid var(--ink); border-radius: 4px 10px 10px 4px; box-shadow: inset 14px 0 0 rgba(0, 0, 0, 0.18), 4px 4px 0 var(--ink); color: var(--paper); display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px 20px 20px 34px; box-sizing: border-box; font-family: "Patrick Hand", cursive; font-size: 28px; line-height: 1.15; }
+.p-note { padding: 12px 14px; background: #F4EDE0; border-radius: 10px; font-size: 15px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.p-dashed { padding: 10px 14px; border: 2px dashed var(--ink); border-radius: 10px; font-size: 15px; }
+
+.p-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.p-btn { border: 2px solid var(--ink); border-radius: 999px; padding: 10px 20px; font-size: 16px; font-weight: 700; cursor: pointer; min-height: 44px; background: var(--paper); color: var(--ink); }
+.p-btn:hover:not(:disabled) { background: #F4EDE0; }
+.p-btn.dark { background: var(--ink); color: var(--paper); }
+.p-btn.small { padding: 4px 14px; min-height: 36px; font-size: 14px; }
+.p-btn:disabled { opacity: 0.5; cursor: default; }
+
+.p-field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; margin: 0; }
+.p-field.narrow { max-width: 260px; }
+.parent .p-field input, .parent .p-field select { font: inherit; font-weight: 400; padding: 10px 12px; border: 2px solid var(--ink); border-radius: 10px; background: var(--paper); min-height: 44px; box-sizing: border-box; margin: 0; width: 100%; }
+.p-check { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 600; min-height: 44px; margin: 0; }
+.p-check input { width: 22px; height: 22px; }
+
+.parent .p-chars { list-style: none; padding: 0; gap: 8px; }
+.p-chars li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--room); }
+.p-chars strong { font-size: 17px; }
+
+/* switch between the parent page and device controls */
+.mode-switch { display: flex; justify-content: flex-end; gap: 4px; padding: 6px 12px; background: #fff; border-bottom: 1px solid #ccc; }
+.mode-switch button { border: none; border-radius: 999px; background: transparent; padding: 8px 14px; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+.mode-switch button[aria-pressed="true"] { background: #2B2622; color: #fff; }
+
+/* home: the hand-drawn reading room with click areas that only show on hover */
+.p-home { display: flex; flex-direction: column; gap: 10px; }
+.p-drawing { position: relative; width: 100%; max-width: 1000px; margin: 0 auto; aspect-ratio: 1166 / 1000; }
+.p-drawing img { width: 100%; height: 100%; display: block; }
+.p-spot { position: absolute; border: 0; border-radius: 24px; background: transparent; cursor: pointer; padding: 0; transition: background 0.2s, box-shadow 0.2s; }
+.p-spot:hover:not(:disabled), .p-spot:focus-visible { background: rgba(255, 244, 205, 0.22); box-shadow: 0 0 0 2px rgba(34, 32, 154, 0.35), 0 0 24px rgba(255, 236, 170, 0.9); outline: none; }
+.p-spot:disabled { cursor: default; }
+.p-tip { position: absolute; left: 50%; bottom: 8px; transform: translate(-50%, 4px); background: rgba(255, 251, 240, 0.94); color: var(--navy); border: 1.5px solid var(--navy); font: 700 13px/1.2 Nunito, system-ui, sans-serif; padding: 4px 9px; border-radius: 999px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.15s, transform 0.15s; }
+.p-spot:hover:not(:disabled) .p-tip, .p-spot:focus-visible .p-tip { opacity: 1; transform: translate(-50%, 0); }
+.p-hint { text-align: center; color: var(--muted); font-size: 14px; }
+
+/* a story opens like a book: the cover swings open onto a two-page spread */
+.p-reader { display: flex; flex-direction: column; gap: 16px; }
+.p-openbook { position: relative; display: grid; grid-template-columns: 1fr 1fr; perspective: 2200px; border: 2px solid var(--ink); border-radius: 6px; background: #EADBB8; padding: 10px; box-shadow: 5px 6px 0 #D8C39A; }
+.p-leaf { background: var(--paper); min-height: 440px; padding: 28px 30px; display: flex; flex-direction: column; gap: 16px; min-width: 0; font-size: 16px; line-height: 1.5; }
+.p-leaf.left { border-radius: 4px 0 0 4px; box-shadow: inset -18px 0 22px -14px rgba(60, 40, 20, 0.35); }
+.p-leaf.right { border-radius: 0 4px 4px 0; box-shadow: inset 18px 0 22px -14px rgba(60, 40, 20, 0.35); }
+.p-folio { margin-top: auto !important; text-align: center; font: 15px "Patrick Hand", cursive; color: var(--muted); }
+.p-flap { position: absolute; top: 4px; bottom: 4px; left: 50%; width: calc(50% - 4px); transform-origin: left center; transform-style: preserve-3d; animation: p-open-cover 1.2s cubic-bezier(0.45, 0.05, 0.3, 1) 0.15s forwards, p-put-away 0s linear 1.35s forwards; z-index: 2; pointer-events: none; }
+.p-flap > div { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border: 2px solid var(--ink); border-radius: 2px 10px 10px 2px; }
+.p-flap .front { color: #FFF8EA; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 30px 30px 30px 44px; font: 34px/1.15 "Patrick Hand", cursive; box-shadow: inset 16px 0 0 rgba(0, 0, 0, 0.18); }
+.p-flap .front small { font: 16px Nunito, sans-serif; opacity: 0.85; }
+.p-flap .back { background: #E8D3A8; transform: rotateY(180deg); border-radius: 10px 2px 2px 10px; }
+@keyframes p-open-cover { from { transform: rotateY(0); } to { transform: rotateY(-180deg); } }
+@keyframes p-put-away { to { visibility: hidden; } }
+.p-leaf > * { animation: p-ink-in 0.5s ease 0.9s both; }
+@keyframes p-ink-in { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 720px) {
+  .p-openbook { grid-template-columns: 1fr; }
+  .p-leaf { min-height: 0; }
+  .p-leaf.left, .p-leaf.right { border-radius: 4px; box-shadow: none; }
+  /* narrow screens: one stacked book, so the cover swings open from the left edge */
+  .p-flap { left: 4px; width: calc(100% - 8px); }
+  .p-flap .front { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p-flap { display: none; }
+  .p-leaf > * { animation: none; }
+  .p-spine { transition: none; }
+}
+
+/* spines share the shelf width so each shelf reads as full */
+.p-spine, .p-spine-empty { flex: 1 1 0; min-width: 22px; max-width: 52px; width: auto; }
